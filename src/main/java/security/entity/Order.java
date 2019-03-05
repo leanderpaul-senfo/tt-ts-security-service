@@ -1,4 +1,4 @@
-package security.domain;
+package security.entity;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import java.util.Date;

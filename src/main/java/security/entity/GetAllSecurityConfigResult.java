@@ -1,12 +1,16 @@
-package security.domain;
+package security.entity;
 
-public class DeleteConfigResult {
+import java.util.ArrayList;
+
+public class GetAllSecurityConfigResult {
 
     private boolean status;
 
     private String message;
 
-    public DeleteConfigResult() {
+    private ArrayList<SecurityConfig> result;
+
+    public GetAllSecurityConfigResult() {
         //Default Constructor
     }
 
@@ -24,5 +28,13 @@ public class DeleteConfigResult {
 
     public void setMessage(String message) {
         this.message = message;
+    }
+
+    public ArrayList<SecurityConfig> getResult() {
+        return result;
+    }
+
+    public void setResult(ArrayList<SecurityConfig> result) {
+        this.result = result;
     }
 }

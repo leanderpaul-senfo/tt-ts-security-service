@@ -1,8 +1,6 @@
-package security.domain;
+package security.entity;
 
-public class UpdateSecurityConfigInfo {
-
-    private String id;
+public class CreateSecurityConfigInfo {
 
     private String name;
 
@@ -10,16 +8,8 @@ public class UpdateSecurityConfigInfo {
 
     private String description;
 
-    public UpdateSecurityConfigInfo() {
+    public CreateSecurityConfigInfo() {
         //Default Constructor
-    }
-
-    public String getId() {
-        return id;
-    }
-
-    public void setId(String id) {
-        this.id = id;
     }
 
     public String getName() {

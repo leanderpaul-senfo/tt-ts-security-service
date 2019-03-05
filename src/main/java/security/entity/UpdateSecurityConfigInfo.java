@@ -1,14 +1,8 @@
-package security.domain;
+package security.entity;
 
-import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
-import org.springframework.data.mongodb.core.mapping.Document;
-import java.util.UUID;
+public class UpdateSecurityConfigInfo {
 
-@Document(collection = "security_config")
-@JsonIgnoreProperties(ignoreUnknown = true)
-public class SecurityConfig {
-
-    private UUID id;
+    private String id;
 
     private String name;
 
@@ -16,15 +10,15 @@ public class SecurityConfig {
 
     private String description;
 
-    public SecurityConfig() {
+    public UpdateSecurityConfigInfo() {
         //Default Constructor
     }
 
-    public UUID getId() {
+    public String getId() {
         return id;
     }
 
-    public void setId(UUID id) {
+    public void setId(String id) {
         this.id = id;
     }
 

@@ -1,16 +1,14 @@
-package security.domain;
+package security.entity;
 
-import java.util.ArrayList;
-
-public class GetAllSecurityConfigResult {
+public class CreateSecurityConfigResult {
 
     private boolean status;
 
     private String message;
 
-    private ArrayList<SecurityConfig> result;
+    private SecurityConfig securityConfig;
 
-    public GetAllSecurityConfigResult() {
+    public CreateSecurityConfigResult() {
         //Default Constructor
     }
 
@@ -30,11 +28,11 @@ public class GetAllSecurityConfigResult {
         this.message = message;
     }
 
-    public ArrayList<SecurityConfig> getResult() {
-        return result;
+    public SecurityConfig getSecurityConfig() {
+        return securityConfig;
     }
 
-    public void setResult(ArrayList<SecurityConfig> result) {
-        this.result = result;
+    public void setSecurityConfig(SecurityConfig securityConfig) {
+        this.securityConfig = securityConfig;
     }
 }

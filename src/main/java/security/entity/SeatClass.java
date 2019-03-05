@@ -1,4 +1,4 @@
-package security.domain;
+package security.entity;
 
 public enum SeatClass {
 

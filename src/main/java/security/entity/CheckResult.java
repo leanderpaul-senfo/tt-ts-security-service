@@ -1,14 +1,14 @@
-package security.domain;
+package security.entity;
 
-public class UpdateSecurityConfigResult {
+public class CheckResult {
 
     private boolean status;
 
     private String message;
 
-    private SecurityConfig result;
+    private String accountId;
 
-    public UpdateSecurityConfigResult() {
+    public CheckResult() {
         //Default Constructor
     }
 
@@ -28,11 +28,11 @@ public class UpdateSecurityConfigResult {
         this.message = message;
     }
 
-    public SecurityConfig getResult() {
-        return result;
+    public String getAccountId() {
+        return accountId;
     }
 
-    public void setResult(SecurityConfig result) {
-        this.result = result;
+    public void setAccountId(String accountId) {
+        this.accountId = accountId;
     }
 }

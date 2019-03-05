@@ -1,14 +1,12 @@
-package security.domain;
+package security.entity;
 
-public class CreateSecurityConfigResult {
+public class DeleteConfigResult {
 
     private boolean status;
 
     private String message;
 
-    private SecurityConfig securityConfig;
-
-    public CreateSecurityConfigResult() {
+    public DeleteConfigResult() {
         //Default Constructor
     }
 
@@ -26,13 +24,5 @@ public class CreateSecurityConfigResult {
 
     public void setMessage(String message) {
         this.message = message;
-    }
-
-    public SecurityConfig getSecurityConfig() {
-        return securityConfig;
-    }
-
-    public void setSecurityConfig(SecurityConfig securityConfig) {
-        this.securityConfig = securityConfig;
     }
 }
