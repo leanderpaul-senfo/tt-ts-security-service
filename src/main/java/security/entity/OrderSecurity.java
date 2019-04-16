@@ -1,13 +1,13 @@
 package security.entity;
 
 
-public class GetOrderInfoForSecurityResult {
+public class OrderSecurity {
 
     private int orderNumInLastOneHour;
 
     private int orderNumOfValidOrder;
 
-    public GetOrderInfoForSecurityResult() {
+    public OrderSecurity() {
         //Default Constructor
     }
 
